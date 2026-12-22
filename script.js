@@ -4,7 +4,7 @@ const $=s=>document.querySelector(s);
 const REDUCED=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let profileName='';
 let authToken='';
-const API_URL='https://script.google.com/macros/s/AKfycbzqIiIAOc_O0ahSY9ft1XNchV3wBTuZY0JITEZm2-Bl9ee40cAl3rWuVnzUTJPFkg8S/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbwc8lI_DZObLNFXmJLraZzeZhwGWXwtUoL-E37WUnzi8Kwkdcs6dOPtiE5WT2cOfu76/exec';
 const DEMO_ACCOUNT={username:'admin',password:'admin'};
 const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
