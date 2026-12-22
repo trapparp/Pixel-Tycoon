@@ -1,0 +1,121 @@
+.pt-auth-wrapper {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.pt-auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  border-radius: 18px;
+  background: var(--surface, #171923);
+  border: 1px solid var(--edge, #303442);
+  color: var(--ink, #ffffff);
+  box-sizing: border-box;
+}
+
+.pt-auth-logo {
+  text-align: center;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.pt-auth-subtitle {
+  text-align: center;
+  color: var(--muted, #999999);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.pt-auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 5px;
+  border-radius: 10px;
+  background: var(--edge, #303442);
+}
+
+.pt-auth-tabs button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: transparent;
+  color: var(--muted, #999999);
+  font-weight: 700;
+}
+
+.pt-auth-tabs button.active {
+  background: var(--accent, #7664ff);
+  color: white;
+}
+
+#pt-auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+#pt-auth-form label {
+  margin: 12px 0 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#pt-auth-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid var(--edge, #303442);
+  background: var(--background, #101117);
+  color: var(--ink, #ffffff);
+  outline: none;
+  font-size: 14px;
+}
+
+#pt-auth-form input:focus {
+  border-color: var(--accent, #7664ff);
+}
+
+.pt-auth-submit {
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: var(--accent, #7664ff);
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.pt-auth-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.pt-auth-recovery {
+  display: block;
+  margin: 18px auto 0;
+  border: none;
+  background: transparent;
+  color: var(--accent, #7664ff);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.pt-auth-message {
+  min-height: 18px;
+  margin-top: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #ff7777;
+  overflow-wrap: anywhere;
+}
